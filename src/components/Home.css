@@ -1,0 +1,32 @@
+.movies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .vertical-card {
+    width: 14rem;
+  }
+  
+  .vertical-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  
+ .tt{
+    font-size: 1rem;
+    font-weight: bold;
+    
+  }
+  .card
+  {
+    box-shadow: 2px 3px 3px black;
+  }
+.f1
+  {
+      display: flex;
+      justify-content: space-between;
+  }
